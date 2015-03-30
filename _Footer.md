@@ -1,0 +1,1 @@
+![Creative Commons License Attribution-ShareAlike 4.0 International](https://i.creativecommons.org/l/by-sa/4.0/80x15.png)_本计划以知识共享署名-相同方式共享 4.0 国际许可协议授权使用。_
