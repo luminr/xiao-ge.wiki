@@ -10,7 +10,9 @@
 
 您可以使用`Ctrl + F`在页面内搜索歌名，或登入[维基百科：大中华地区高等学校校歌列表](https://zh.wikipedia.org/wiki/User:LUMINR/%E5%A4%A7%E4%B8%AD%E5%8D%8E%E5%9C%B0%E5%8C%BA%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%A0%A1%E6%AD%8C%E5%88%97%E8%A1%A8)使用校名、作者进一步检索。
 
-- [[浙江省立第一师范学校校歌]]，1914年
+点击![维基文库](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wikisource-logo.svg/15px-Wikisource-logo.svg.png)图标进入该文档在维基文库的版本。
+
+- [[浙江省立第一师范学校校歌]][![维基文库](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wikisource-logo.svg/15px-Wikisource-logo.svg.png)](https://zh.wikisource.org/wiki/%E6%B5%99%E6%B1%9F%E7%9C%81%E7%AB%8B%E7%AC%AC%E4%B8%80%E5%B8%88%E8%8C%83%E5%AD%A6%E6%A0%A1%E6%A0%A1%E6%AD%8C)，1914年
 - [[清华大学校歌]]，1923年
 - [[复旦大学校歌]]，1925年
 - [[清华大学校歌（合唱版）|清华大学校歌#合唱版]]，1930年
