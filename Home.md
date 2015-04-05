@@ -15,7 +15,7 @@
 - [[浙江省立第一师范学校校歌]][![维基文库](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wikisource-logo.svg/15px-Wikisource-logo.svg.png)](https://zh.wikisource.org/wiki/%E6%B5%99%E6%B1%9F%E7%9C%81%E7%AB%8B%E7%AC%AC%E4%B8%80%E5%B8%88%E8%8C%83%E5%AD%A6%E6%A0%A1%E6%A0%A1%E6%AD%8C)，1914年
 - [[南京高等师范学校校歌]][![维基文库](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wikisource-logo.svg/15px-Wikisource-logo.svg.png)](https://zh.wikisource.org/wiki/%E5%8D%97%E4%BA%AC%E9%AB%98%E7%AD%89%E5%B8%AB%E7%AF%84%E5%AD%B8%E6%A0%A1%E6%A0%A1%E6%AD%8C)，1915年
 - [[清华大学校歌]]，1923年
-- [[中山大学校歌]]，1924年后
+- [[中山大学校歌]]，1924年
 - [[复旦大学校歌]]，1925年
 - [[清华大学校歌（合唱版）|清华大学校歌#合唱版]]，1930年
 - [[北洋大学校歌]]，1935年
