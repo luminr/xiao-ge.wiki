@@ -1,10 +1,10 @@
 # 老校歌搜集计划
 
-本计划启动于2015年4月，计划尽可能地收集1949年前创作的中文校歌。欢迎参与编辑。若有兴趣，请看[项目首页](https://github.com/luminr/xiao-ge)。
+本计划启动于2015年4月，计划尽可能地收集1949年前创作的中文校歌。欢迎参与编辑，请看[项目首页](https://github.com/luminr/xiao-ge)。
 
 ## 浏览
 
-您可以使用`Ctrl + F`在页面内搜索歌名，或登入[维基百科中1949年前的中文校歌的索引页](https://zh.wikipedia.org/wiki/User:LUMINR/%E5%A4%A7%E4%B8%AD%E5%8D%8E%E5%9C%B0%E5%8C%BA%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%A0%A1%E6%AD%8C%E5%88%97%E8%A1%A8)索引页，使用校名、作者进一步检索。
+您可以使用`Ctrl + F`在页面内搜索歌名，或登入在维基百科中的[1949年前的中文校歌索引页](https://zh.wikipedia.org/wiki/User:LUMINR/%E5%A4%A7%E4%B8%AD%E5%8D%8E%E5%9C%B0%E5%8C%BA%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%A0%A1%E6%AD%8C%E5%88%97%E8%A1%A8)索引页，使用校名、作者进一步检索。
 
 点击![维基文库](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wikisource-logo.svg/15px-Wikisource-logo.svg.png)图标进入该文档在维基文库的版本。
 
