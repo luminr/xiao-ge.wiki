@@ -13,6 +13,7 @@
 - [[南开大学校歌]][![维基文库](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wikisource-logo.svg/15px-Wikisource-logo.svg.png)](https://zh.wikisource.org/wiki/%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6%E6%A0%A1%E6%AD%8C)，1919年
 - [[厦门大学校歌]]，1921年
 - [[清华大学校歌]]，1923年
+- [[沪江大学校歌]]，1923年
 - [[中山大学校歌]]，1924年
 - [[复旦大学校歌]]，1925年
 - [[光华大学校歌]]，1925年
