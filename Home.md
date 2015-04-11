@@ -26,7 +26,7 @@
 
 ## 授权
 
-![Creative Commons License Attribution-ShareAlike 4.0 International](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)
+![Creative Commons License Attribution-ShareAlike 4.0 International](https://licensebuttons.net/l/by-sa/4.0/88x31.png)
 
 本计划的文件和乐谱以知识共享署名-相同方式共享 4.0 国际许可协议授权使用。意味着您可以自由复制、散布、展示这些文件，但必须注明本计划的网址（`https://github.com/luminr/xiao-ge/`）。而且如果您根据本计划的内容进行改编等二次创作，您必须以同样方式（知识共享署名-相同方式共享）授权您的作品。
 
